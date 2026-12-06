@@ -1,0 +1,7 @@
+PASS identical raw and KPI counts and hashes on replay
+308	6366727935773635996
+49357	11895442874740452527
+PASS exact hashes on replay in the course ClickHouse 22.1
+308	3918132774211368013
+49357	11895442874740452527
+PASS both versions: identical raw hash and exact KPI keys, counts and money; max ratio difference 0
