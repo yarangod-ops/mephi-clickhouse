@@ -428,5 +428,5 @@ Expression ((Project names + Projection))
           Ranges: 2
 181.61	1006
 181.61	1006
-mephi_comparison_kpi	12	163	6194
-mephi_comparison_raw	16	2048	28918
+mephi_comparison_kpi	30	163	6194
+mephi_comparison_raw	30	2048	28918

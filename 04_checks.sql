@@ -32,7 +32,7 @@ FROM (
             AND minIf(event_ts,event_type='conversion')<=minIf(event_ts,event_type='click'))
 );
 
--- Compare signed totals from both sides at every key, without using the ETL query.
+-- Сверяем показатели витрины с исходными событиями по каждой кампании, дате и каналу.
 SELECT throwIf(count()>0,'missing, duplicated or unreconciled mart key')
 FROM (
     SELECT campaign_id,event_date,channel_id

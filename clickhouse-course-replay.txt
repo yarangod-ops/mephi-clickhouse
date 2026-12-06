@@ -427,5 +427,5 @@ Expression ((Projection + Before ORDER BY))
               Granules: 2/3
 181.61	1006
 181.61	1006
-mephi_comparison_kpi	12	163	6194
+mephi_comparison_kpi	13	163	6194
 mephi_comparison_raw	19	2048	45056

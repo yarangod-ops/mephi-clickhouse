@@ -1,5 +1,5 @@
 USE ad_analytics;
--- The SQL is a complete simulation for one date, with exclusive ownership of these tables.
+-- Готовим данные к отчётной дате в отдельных таблицах.
 CREATE TABLE IF NOT EXISTS next_channels AS channels;
 CREATE TABLE IF NOT EXISTS next_campaigns AS campaigns;
 CREATE TABLE IF NOT EXISTS next_events AS raw_ads_events;
